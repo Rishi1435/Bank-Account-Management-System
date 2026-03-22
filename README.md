@@ -1,5 +1,7 @@
 # Bank Account Management System
 
+[![Demo Video](https://img.shields.io/badge/Demo_Video-YouTube-red?style=for-the-badge&logo=youtube)](https://youtu.be/oFJUBmWyZnI)
+
 This project is a Bank Account Management API using the **Event Sourcing** and **CQRS (Command Query Responsibility Segregation)** patterns, built with **Axon Framework** and **Spring Boot**, with **PostgreSQL** serving as the database for both the event store and the projections (read models).
 
 ## Architecture
